@@ -15,3 +15,5 @@ Via impressão, gere as camadas de acordo com o tipo de procedimento escolhido:
 * **Legenda:** (Opcional) _F.Silk_ sem espelhamento.
 
 **Importante:** Usar sempre altas resoluções (1200 dpi) e impressão a laser.
+
+**¹Fonte:** https://helpx.adobe.com/br/acrobat/kb/print-portion-page-acrobat-reader.html
