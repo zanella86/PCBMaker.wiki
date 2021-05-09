@@ -1,1 +1,0 @@
-**¹Fonte:** https://helpx.adobe.com/br/acrobat/kb/print-portion-page-acrobat-reader.html
